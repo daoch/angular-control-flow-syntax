@@ -1,0 +1,9 @@
+@defer (when isImageVisible) {
+<img src="https://angular.io/assets/images/logos/angular/angular.png" alt="Angular Logo">
+} @placeholder {
+<p>While there's no content</p>
+}
+
+@if (!isImageVisible) {
+<button (click)="showImage()">Mostrar Imagen</button>
+}

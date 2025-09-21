@@ -1,0 +1,9 @@
+@defer (when isContentReady) {
+<p>Component</p>
+} @loading(after 100ms; minimum 1s) {
+<p>Loading...</p>
+} @placeholder {
+<p>Setting up the content</p>
+} @error {
+<p>Error loading the content</p>
+}

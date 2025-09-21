@@ -1,0 +1,7 @@
+@defer (when isImageVisible) {
+<img src="https://angular.io/assets/images/logos/angular/angular.png" alt="Angular Logo">
+}
+
+@if (!isImageVisible) {
+<button (click)="showImage()">Mostrar Imagen</button>
+}
